@@ -1,0 +1,23 @@
+# Allowlist: no Apple firmware, keys, device dumps or build output may ever get in.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/*.sh
+!/tools/
+!/ramdisk/
+!/device/
+!/probe/
+!/work/
+/work/*
+!/work/out/
+/work/out/*
+!/work/out/names_se.txt
+/probe/build/
+*.elf
+__pycache__/
+*.img4
+*.im4p
+*.dmg
+*.ipsw
+*.raw
